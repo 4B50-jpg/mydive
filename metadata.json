@@ -1,0 +1,6 @@
+{
+  "name": "MyDive",
+  "description": "Your personal AI assistant powered by live web knowledge, image understanding, voice input/output, and private local memory.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
